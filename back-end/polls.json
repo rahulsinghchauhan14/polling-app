@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "Favorite Programming Language",
+    "question": "What's your favorite programming language?",
+    "description": "Help us understand the most popular programming languages among developers",
+    "category": "Technology",
+    "createdAt": "2024-01-15",
+    "totalVotes": 126,
+    "isActive": true,
+    "options": [
+      { "id": 1, "text": "JavaScript", "votes": 45 },
+      { "id": 2, "text": "Python", "votes": 32 },
+      { "id": 3, "text": "TypeScript", "votes": 28 },
+      { "id": 4, "text": "Go", "votes": 21 }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Best Frontend Framework",
+    "question": "Which frontend framework do you prefer?",
+    "description": "Help us choose the best frontend framework in the market",
+    "category": "Frontend",
+    "createdAt": "2024-02-10",
+    "totalVotes": 105,
+    "isActive": true,
+    "options": [
+      { "id": 1, "text": "React", "votes": 41 },
+      { "id": 2, "text": "Vue.js", "votes": 29 },
+      { "id": 3, "text": "Angular", "votes": 21 },
+      { "id": 4, "text": "Svelte", "votes": 14 }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Top Node.js Framework",
+    "question": "What's your go-to Node.js framework?",
+    "description": "Select your preferred backend Node.js framework",
+    "category": "Backend",
+    "createdAt": "2024-03-12",
+    "totalVotes": 84,
+    "isActive": true,
+    "options": [
+      { "id": 1, "text": "Express.js", "votes": 35 },
+      { "id": 2, "text": "NestJS", "votes": 24 },
+      { "id": 3, "text": "Koa", "votes": 13 },
+      { "id": 4, "text": "Fastify", "votes": 12 }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Preferred Database Solution",
+    "question": "Which database do you recommend for modern apps?",
+    "description": "Discuss your preferred choice for database technology",
+    "category": "Databases",
+    "createdAt": "2024-04-18",
+    "totalVotes": 87,
+    "isActive": true,
+    "options": [
+      { "id": 1, "text": "MongoDB", "votes": 30 },
+      { "id": 2, "text": "PostgreSQL", "votes": 25 },
+      { "id": 3, "text": "MySQL", "votes": 18 },
+      { "id": 4, "text": "Firebase", "votes": 14 }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Essential Developer Tool",
+    "question": "What tool boosts your productivity the most?",
+    "description": "Share the developer tool that enhances your work flow",
+    "category": "Tools",
+    "createdAt": "2024-05-05",
+    "totalVotes": 107,
+    "isActive": true,
+    "options": [
+      { "id": 1, "text": "VS Code", "votes": 45 },
+      { "id": 2, "text": "GitHub Copilot", "votes": 23 },
+      { "id": 3, "text": "Postman", "votes": 19 },
+      { "id": 4, "text": "Docker", "votes": 20 }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Best API Authentication Method",
+    "question": "Your preferred method for securing APIs?",
+    "description": "Choose the best way to authenticate API users",
+    "category": "APIs",
+    "createdAt": "2024-06-25",
+    "totalVotes": 99,
+    "isActive": true,
+    "options": [
+      { "id": 1, "text": "JWT", "votes": 44 },
+      { "id": 2, "text": "OAuth", "votes": 28 },
+      { "id": 3, "text": "API Key", "votes": 17 },
+      { "id": 4, "text": "Session Tokens", "votes": 10 }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Work Environment Preference",
+    "question": "What's your preferred work style?",
+    "description": "Let us know your preferred working condition",
+    "category": "Career",
+    "createdAt": "2024-07-30",
+    "totalVotes": 87,
+    "isActive": true,
+    "options": [
+      { "id": 1, "text": "Remote", "votes": 39 },
+      { "id": 2, "text": "Hybrid", "votes": 31 },
+      { "id": 3, "text": "On-site", "votes": 11 },
+      { "id": 4, "text": "No Preference", "votes": 6 }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Favorite CI/CD Platform",
+    "question": "Which CI/CD platform do you mostly use?",
+    "description": "Vote for your continuous integration and delivery tool",
+    "category": "DevOps",
+    "createdAt": "2024-08-11",
+    "totalVotes": 72,
+    "isActive": true,
+    "options": [
+      { "id": 1, "text": "GitHub Actions", "votes": 36 },
+      { "id": 2, "text": "GitLab CI", "votes": 15 },
+      { "id": 3, "text": "Jenkins", "votes": 12 },
+      { "id": 4, "text": "CircleCI", "votes": 9 }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Preferred Testing Library",
+    "question": "Which library do you use for frontend testing?",
+    "description": "Select your preferred testing utilities",
+    "category": "Testing",
+    "createdAt": "2024-09-08",
+    "totalVotes": 83,
+    "isActive": true,
+    "options": [
+      { "id": 1, "text": "Jest", "votes": 37 },
+      { "id": 2, "text": "React Testing Library", "votes": 22 },
+      { "id": 3, "text": "Mocha", "votes": 10 },
+      { "id": 4, "text": "Cypress", "votes": 14 }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "AI Tool Adoption",
+    "question": "Have you integrated AI tools in your workflow?",
+    "description": "Learn about AI adoption trends in development",
+    "category": "AI",
+    "createdAt": "2024-10-19",
+    "totalVotes": 92,
+    "isActive": true,
+    "options": [
+      { "id": 1, "text": "Yes, daily", "votes": 25 },
+      { "id": 2, "text": "Occasionally", "votes": 32 },
+      { "id": 3, "text": "Experimenting", "votes": 18 },
+      { "id": 4, "text": "Not yet", "votes": 17 }
+    ]
+  }
+]
